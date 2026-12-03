@@ -1,0 +1,78 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BARASALAY AGRICULTURE ACADEMY</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #eaf7e9;
+  text-align: center;
+}
+header {
+  background: #087a35;
+  color: white;
+  padding: 25px 10px;
+}
+h1 { font-size: 25px; }
+.card {
+  background: white;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px #aaa;
+}
+button {
+  background: #087a35;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🌱 BARASALAY AGRICULTURE ACADEMY</h1>
+<p>खेती सीखें, आगे बढ़ें</p>
+</header>
+
+<div class="card">
+<h2>🌾 आपका स्वागत है</h2>
+<p>कृषि शिक्षा और सफलता का नया सफर।</p>
+</div>
+
+<div class="card">
+<h2>📚 Agriculture Notes</h2>
+<p>कृषि के महत्वपूर्ण नोट्स जल्द उपलब्ध होंगे।</p>
+<button>Notes देखें</button>
+</div>
+
+<div class="card">
+<h2>📝 Weekly Test</h2>
+<p>अपनी तैयारी जांचें।</p>
+<button>Test शुरू करें</button>
+</div>
+
+<div class="card">
+<h2>🏆 Weekly Winner</h2>
+<p>हर सप्ताह विजेता को मिलेगा विशेष उपहार!</p>
+</div>
+
+<div class="card">
+<h2>💡 आज की प्रेरणा</h2>
+<p>मेहनत का बीज बोओ, सफलता की फसल काटो।</p>
+</div>
+
+<footer>
+<p>© BARASALAY AGRICULTURE ACADEMY</p>
+</footer>
+
+</body>
+</html>
